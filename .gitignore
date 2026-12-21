@@ -1,0 +1,18 @@
+/build/
+/out/
+/.vs/
+CMakeUserPresets.json
+*.user
+*.exe
+*.pdb
+*.obj
+*.res
+
+# Local development
+/OLD/
+/build/
+/.vs/
+*.zip
+*.exe
+*.obj
+*.pdb
