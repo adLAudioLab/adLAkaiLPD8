@@ -2,6 +2,8 @@
 
 A lightweight, portable Windows editor for the original Akai LPD8, by adLAudioLab. Independent project, not affiliated with Akai Professional.
 
+[**Download latest version — Windows x64**](https://github.com/adLAudioLab/adLAkaiLPD8/releases/latest)
+
 ## Features
 
 - Native Win32 / WinMM, C++17; no JUCE or Qt dependencies.
