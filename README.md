@@ -32,6 +32,10 @@ The Release executable embeds its icon and logo and uses the static MSVC runtime
 
 Connect the controller, read its preset, edit the desired assignments and click Write. Save or back up important presets before changing hardware settings. Close other MIDI applications if they prevent access to the controller.
 
+## Screenshot
+
+![adLAkaiLPD8 interface](screenshot.png)
+
 ## Licensing
 
 Copyright (c) 2026 adLAudioLab. This application is licensed under the GNU Affero General Public License, version 3 (AGPL-3.0-only). See `LICENSE`. Retain all applicable upstream notices when redistributing.
